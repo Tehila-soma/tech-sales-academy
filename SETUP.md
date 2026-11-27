@@ -48,3 +48,9 @@ You need three free accounts: GitHub, Supabase, Vercel. Nothing here has been te
 2. On GitHub: Add file > Upload files. Drag in everything from this folder again (files and the app, components, lib, supabase folders). Commit changes. Vercel redeploys on its own in about a minute.
 3. Open your site. Dashboard now has Continue learning, a daily goal bar and a module list. Open Curriculum > Module 1 > a lesson.
 4. Test: scroll down a lesson, type a note, tap Bookmark, tap Mark lesson complete. Refresh, then open the same lesson on your phone. Everything should still be there.
+
+---
+# Phase 3 update
+1. Supabase > SQL Editor > new EMPTY query. Paste supabase/migrations/0004_glossary.sql and Run once.
+2. Upload everything to GitHub again (same as before). Vercel redeploys.
+3. Check: Glossary page searches and bookmarks; My notes page shows your lesson notes and bookmarks.
