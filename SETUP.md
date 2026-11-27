@@ -41,3 +41,10 @@ You need three free accounts: GitHub, Supabase, Vercel. Nothing here has been te
 - [ ] Forgot password email arrives and the link lets you set a new one.
 - [ ] Sign in on your iPhone with the same account: dashboard loads.
 - [ ] Table Editor > `quiz_answer_keys` is empty/inaccessible from the app (answers stay private).
+
+---
+# Phase 2 update
+1. Supabase > SQL Editor > new query. Paste the full text of `supabase/migrations/0002_phase2.sql` and click Run. Run it once only.
+2. On GitHub: Add file > Upload files. Drag in everything from this folder again (files and the app, components, lib, supabase folders). Commit changes. Vercel redeploys on its own in about a minute.
+3. Open your site. Dashboard now has Continue learning, a daily goal bar and a module list. Open Curriculum > Module 1 > a lesson.
+4. Test: scroll down a lesson, type a note, tap Bookmark, tap Mark lesson complete. Refresh, then open the same lesson on your phone. Everything should still be there.
